@@ -1,0 +1,12 @@
+{
+  "name": "musup-firestore-pump",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/firestore": "^7.11.0",
+    "@google-cloud/functions-framework": "^3.4.5"
+  },
+  "scripts": {
+    "start": "functions-framework --target=saveWhatsappMessage"
+  }
+}
